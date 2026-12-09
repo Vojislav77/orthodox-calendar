@@ -2,7 +2,7 @@
 
 A complete Orthodox liturgical calendar for 2026 following the Serbian Orthodox Church (Српска православна црква) calendar. The application is a single-page, dependency-free web app that shows every day of the year with its New Style (Gregorian) and Old Style (Julian) date, saints and feasts, fasting rules, patron-saint days (крсне славе), readings, and folk customs.
 
-**Тражите календар за 2027?** [Отворите бесплатни православни календар за 2027. годину](https://vojislav77.github.io/orthodox-calendar-2027/).
+**Тражите календар за 2027?** [Отворите бесплатни православни календар за 2027. годину]([https://vojislav77.github.io/orthodox-calendar-2027/](https://github.com/Vojislav77/orthodox-calendar-2027)).
 
 ![License](https://img.shields.io/badge/license-MIT-purple)
 ![PWA](https://img.shields.io/badge/PWA-enabled-blue)
