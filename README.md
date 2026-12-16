@@ -272,8 +272,8 @@ Additional maps in the same script:
 ### Installation (web)
 
 ```bash
-git clone https://github.com/Vojislav77/orthodox-calendar-2026.git
-cd orthodox-calendar-2026
+git clone https://github.com/Vojislav77/orthodox-calendar.git
+cd orthodox-calendar
 # open index.html, or:
 python3 -m http.server 8000
 # then visit http://localhost:8000
